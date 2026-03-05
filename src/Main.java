@@ -60,8 +60,8 @@ public static void main(String[] args) {
         int choice = readNumber();  
         switch (choice) {  
             case 1: donorModule(); break;  
-            case 2: System.out.println("Admin module not implemented yet."); break;  
-            case 3: System.out.println("Recipient module not implemented yet."); break;  
+            case 2: Admin.adminlogin();break; 
+            case 3: Recipient.recipientlogin();break;
             case 4: System.out.println("Exiting system..."); return;  
             default: System.out.println("Invalid option.");  
         }  
